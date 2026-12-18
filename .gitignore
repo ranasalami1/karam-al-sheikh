@@ -1,0 +1,36 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Backups
+*.dump
+*.bak
+karam_uploads_backup.zip
+karam_backup.dump
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Ignore generated folders at any level
+**/.venv/
+**/venv/
+**/node_modules/
+**/.next/
+
+# ZIP archives and backups
+*.zip
